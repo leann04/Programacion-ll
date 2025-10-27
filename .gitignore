@@ -1,0 +1,9 @@
+# Archivos compilados
+build/
+dist/
+*.class
+
+# Archivos de NetBeans (privados)
+nbproject/private/
+nbbuild/
+nbdist/
